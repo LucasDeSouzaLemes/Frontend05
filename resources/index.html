@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 05 :: TF</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Login Form -->
+        <div id="login-container" class="container">
+            <h2>Login</h2>
+            <form id="login-form">
+                <input type="email" id="email" placeholder="Email" required>
+                <input type="password" id="password" placeholder="Senha" required>
+                <button type="submit">Entrar</button>
+            </form>
+        </div>
+
+        <!-- Main App -->
+        <div id="main-container" class="container hidden">
+            <header>
+                <h1>Usuários</h1>
+                <button id="logout-btn">Sair</button>
+            </header>
+
+            <!-- Upload Section -->
+            <div class="upload-section">
+                <h3>Upload de Imagem</h3>
+                <input type="file" id="image-upload" accept="image/*">
+                <button id="upload-btn">Enviar Imagem</button>
+            </div>
+
+            <!-- Users List -->
+            <div class="users-section">
+                <div id="users-list"></div>
+                <div class="pagination">
+                    <button id="prev-btn" disabled>Anterior</button>
+                    <span id="page-info">Página 1</span>
+                    <button id="next-btn">Próximo</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="./main.ts"></script>
+</body>
+</html>
